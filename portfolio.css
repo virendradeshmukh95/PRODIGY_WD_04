@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* COLOR PALETTE */
+:root {
+  --bg: #f4efe9;
+  --card: #fffaf3;
+  --primary: #3b2f2f;
+  --accent: #7a8f6a;
+  --text: #2e2e2e;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+}
+
+/* MAIN WRAPPER (ROUNDED PORTFOLIO) */
+.portfolio-wrapper {
+  max-width: 1100px;
+  width: 95%;
+  background: var(--bg);
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+.header {
+  background: var(--card);
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--primary);
+  font-size: 26px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* HOME */
+.home {
+  text-align: center;
+  padding: 70px 30px;
+}
+
+.profile-img {
+  width: 180px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  
+  object-position: center top;  
+
+  border: 5px solid var(--accent);
+  margin-bottom: 20px;
+}
+.home span {
+  color: var(--accent);
+}
+
+/* CARD SECTIONS */
+.card {
+  background: var(--card);
+  margin: 30px;
+  padding: 40px;
+  border-radius: 30px;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+/* SKILLS GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.box {
+  background: var(--bg);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* PROJECTS */
+.projects-list li {
+  margin: 10px 0;
+  list-style: none;
+  padding-left: 10px;
+  border-left: 4px solid var(--accent);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--card);
+  border-radius: 0 0 40px 40px;
+}
